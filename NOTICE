@@ -1,0 +1,48 @@
+QuantumComplexityTheory
+Copyright 2026 Qatlib Contributors.
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The Lean sources in this repository were exported as a clean snapshot from a
+private repository of the QuantumAtlas open-question research line. The export
+changed module paths and namespace prefixes, renamed one consumer module, and
+removed or reworded internal tracking references in comments. The proofs are
+unchanged.
+
+Source: commit 64d8ae580f4649bacbde36f965dcc9f18db15dcf of the QuantumAtlas
+open-question research repository (its main branch at the time of the export).
+No build of the source repository was run for this snapshot; the CI of the
+pull request that added the sources is the build check.
+
+Scope: 379 library modules in nine units (Shallow2DBoundary, BQPPH,
+QmaQcmaRelation, NPAdvantage, QuantumPCP, CircuitSimulationCostFrontier,
+Foundations/Analysis, ConservativeExchangePartialMixing and
+EastTerminalGlassRelaxation) and 32 strict consumers.
+
+Changes:
+- The module roots QatlibOpenQuestions.OpenQuestions,
+  QatlibOpenQuestions.Foundations and QatlibDev.OpenQuestions, and the
+  declaration roots Qatlib.LCHSCommutatorScaling, Qatlib.NPAdvantage,
+  Qatlib.OracleComplexityModels and Qatlib.QuantumPCP, became
+  QuantumComplexityTheory; the test root QatlibOpenQuestionsTests became
+  QuantumComplexityTheoryTests; module paths follow the module roots.
+  Research sub-namespaces without a shared prefix keep their names.
+- One consumer whose file name carried the identifier of an internal question
+  was renamed OracleComplexityModelsVocabularyRegression, together with its
+  namespace.
+- 365 research-tracking lines were removed from 364 files.
+- Comments were reworded in 243 files: the copyright line (185 files); 71
+  references to files of the private research workspace; 16 references to
+  numerical check scripts and to their output markers; 10 references to
+  internal task directories and contract files; 9 internal identifiers (of
+  questions, merge requests, a work wave and a tool); 6 passages of
+  internal review wording; and one sentence that named the research
+  workspace.
+- In the consumer NPAdvantageRegression, twelve dotted references to the unit
+  NPAdvantage are written with its full former name Qatlib.NPAdvantage.
+Outside comments, every exported file equals the source file after the
+module-path and namespace rename, byte for byte. The build files, the two
+READMEs, this notice, the formalization note and
+verification/QuantumComplexityTheoryTests/AxiomAudit.lean were written for
+this repository and are not part of the source. The transitive Qatlib import
+closure of this repository has 68 modules.
