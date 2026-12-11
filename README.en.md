@@ -9,11 +9,11 @@ Lean 4 formalization of the quantum complexity theory research line: the boundar
 
 ## Contents
 
-394 library modules and 32 strict consumer files in 9 research units:
+395 library modules and 32 strict consumer files in 9 research units:
 
 | Unit | Modules | Contents |
 | --- | ---: | --- |
-| `Shallow2DBoundary` | 369 | The boundary of shallow two-dimensional circuits: cut rank, rank-one criteria and the tensor witness, the decision complexity of explicit circuit families such as V_even and V_alt, entropy and conditional-mutual-information chains, graph states and stabilizers, light-cone independence, and the chain of premises from purity criteria to the frontier theorem |
+| `Shallow2DBoundary` | 370 | The boundary of shallow two-dimensional circuits: cut rank, rank-one criteria and the tensor witness, the decision complexity of explicit circuit families such as V_even and V_alt, entropy and conditional-mutual-information chains, graph states and stabilizers, light-cone independence, and the chain of premises from purity criteria to the frontier theorem |
 | `BQPPH` | 5 | An integer representation of explicit two-fold Forrelation, exact integer thresholds and Boolean phase elimination, and the classical-oracle separation model; the model modules state that the legacy model does not represent a standard BQP/PH oracle machine and that the finite identities assert no complexity-class inclusion or separation |
 | `QmaQcmaRelation` | 2 | Definitions of three legacy propositions (QMA membership of the spectral language, that the spectral language is not in QCMA, and a uniform complexity encoding that would give both), with proofs that the latter two are false |
 | `NPAdvantage` | 6 | The classical comparison for the image-search model: correctness of the finite-list classical image scan, explicit finite coefficient scanning, and the definition of quality-threshold success with four properties |
