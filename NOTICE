@@ -58,3 +58,13 @@ numerical check scripts (5 files). Outside comments every backfilled
 file equals the source file after the module-path and namespace rename,
 byte for byte. The CI of the pull request that added them is the build
 check.
+
+Second backfill of the unit Shallow2DBoundary. Source: commit
+019ab0c2dd0ce540408a3dcc608e72ff453442ca of the same repository, the
+freeze point of the backfill. 1 library module was added; the strict
+consumers are unchanged. The same export rules were applied: 1
+research-tracking line was removed from 1 file, and comments were
+reworded in 1 file: the copyright line (1 file). Outside comments every
+backfilled file equals the source file after the module-path and
+namespace rename, byte for byte. The CI of the pull request that added
+them is the build check.
