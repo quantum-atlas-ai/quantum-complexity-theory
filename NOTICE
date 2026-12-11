@@ -46,3 +46,15 @@ READMEs, this notice, the formalization note and
 verification/QuantumComplexityTheoryTests/AxiomAudit.lean were written for
 this repository and are not part of the source. The transitive Qatlib import
 closure of this repository has 68 modules.
+
+Backfill of the unit Shallow2DBoundary. Source: commit
+480352989ca5aa379a80e0a255375ca057a71c09 of the same repository, the
+freeze point of the backfill. 15 library modules were added and 1 was
+replaced by its later version (LightconeSingleSite.lean); the strict
+consumers are unchanged. The same export rules were applied: 16
+research-tracking lines were removed from 16 files, and comments were
+reworded in 16 files: the copyright line (16 files) and references to
+numerical check scripts (5 files). Outside comments every backfilled
+file equals the source file after the module-path and namespace rename,
+byte for byte. The CI of the pull request that added them is the build
+check.
