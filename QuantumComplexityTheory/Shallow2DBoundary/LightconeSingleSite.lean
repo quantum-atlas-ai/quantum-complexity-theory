@@ -15,7 +15,7 @@ set_option maxHeartbeats 2000000
 
 /-!
 
-# P9.122, single-site correlations vanish beyond the light cone (corrected form, partial)
+# P9.122, single-site correlations vanish beyond the light cone (corrected form)
 
 Source: `DELTA2D3-P32.md` §5 (inventory: P9.122). The source states that single-site correlations of
 the depth-3 `H,V,H` family vanish for **column distance `≥ 3`**; the source's own correction records
@@ -33,9 +33,10 @@ column distance `≥ 4`.
   operators at column distance `≥ 4` vanishes (via the general P9.50 machinery and the Pauli
   factorisation theorem `pauliExpectation_pauliMul_of_rhoUnionSplit_eq_kron`).
 
-**Not formalised.** A formal counterexample showing that the **literal** distance-3 statement fails:
-the source records the measured value `2.61 × 10^-2`, which is cited numerically. Therefore the item
-is recorded as **partial**.
+**The other direction** is in `LightconeDistanceThree.lean`: an exact counterexample showing that the
+**literal** distance-3 statement fails (left site in an odd column, right site in an even column).  Which
+distance-3 pairs are separated is settled in `LightconeParitySeparation.lean`: the correlation factorises
+at distance 3 whenever the left column is even.
 -/
 
 namespace QuantumComplexityTheory.Shallow2DBoundary.LightconeSingleSite
@@ -157,7 +158,7 @@ lemma rho_trace_one_circuit {n : ℕ} (gs : List (Gate n)) (S : Finset (Fin n)) 
   show normSq (applyGates gs (allZeroState n)) = 1
   rw [normSq_applyGates, normSq_allZeroState]
 
-/-- **P9.122 (partial), the `ZZ` correlation**: at column distance `≥ 4` the connected correlation
+/-- **P9.122, the `ZZ` correlation**: at column distance `≥ 4` the connected correlation
 `⟨Z_u Z_v⟩ - ⟨Z_u⟩⟨Z_v⟩` vanishes — equivalently the expectation of the product equals the product
 of the expectations. -/
 theorem zz_correlation_zero {W : ℕ} (gs : List (Gate (W * 2))) (hgs : IsP40Gates gs)
@@ -196,9 +197,9 @@ theorem zz_correlation_zero {W : ℕ} (gs : List (Gate (W * 2))) (hgs : IsP40Gat
   exact pauliExpectation_pauliMul_of_rhoUnionSplit_eq_kron (subset_refl _) hB
     (disjoint_of_subset_bcone hb) _ _ hPA hQB _ _ hX htrace
 
-/-- **P9.122, the summary (partial)**: (i) sites at column distance `≥ 4` have disjoint backward
-cones; (ii) their `ZZ` correlations vanish. The literal distance-3 statement is corrected in the
-source and is not formalised here. -/
+/-- **P9.122, the summary**: (i) sites at column distance `≥ 4` have disjoint backward cones;
+(ii) their `ZZ` correlations vanish. The literal distance-3 statement fails; the counterexample is in
+`LightconeDistanceThree.lean`. -/
 theorem lightcone_single_site_summary {W : ℕ} (gs : List (Gate (W * 2))) (hgs : IsP40Gates gs)
     {c1 c2 : Fin W} {h1 h2 : Fin 2} (hd : c1.val + 4 ≤ c2.val) :
     (Disjoint (bcone {qsite W c1 h1} gs) (bcone {qsite W c2 h2} gs)) ∧

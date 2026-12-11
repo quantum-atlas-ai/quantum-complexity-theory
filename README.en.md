@@ -9,11 +9,11 @@ Lean 4 formalization of the quantum complexity theory research line: the boundar
 
 ## Contents
 
-379 library modules and 32 strict consumer files in 9 research units:
+394 library modules and 32 strict consumer files in 9 research units:
 
 | Unit | Modules | Contents |
 | --- | ---: | --- |
-| `Shallow2DBoundary` | 354 | The boundary of shallow two-dimensional circuits: cut rank, rank-one criteria and the tensor witness, the decision complexity of explicit circuit families such as V_even and V_alt, entropy and conditional-mutual-information chains, graph states and stabilizers, light-cone independence, and the chain of premises from purity criteria to the frontier theorem |
+| `Shallow2DBoundary` | 369 | The boundary of shallow two-dimensional circuits: cut rank, rank-one criteria and the tensor witness, the decision complexity of explicit circuit families such as V_even and V_alt, entropy and conditional-mutual-information chains, graph states and stabilizers, light-cone independence, and the chain of premises from purity criteria to the frontier theorem |
 | `BQPPH` | 5 | An integer representation of explicit two-fold Forrelation, exact integer thresholds and Boolean phase elimination, and the classical-oracle separation model; the model modules state that the legacy model does not represent a standard BQP/PH oracle machine and that the finite identities assert no complexity-class inclusion or separation |
 | `QmaQcmaRelation` | 2 | Definitions of three legacy propositions (QMA membership of the spectral language, that the spectral language is not in QCMA, and a uniform complexity encoding that would give both), with proofs that the latter two are false |
 | `NPAdvantage` | 6 | The classical comparison for the image-search model: correctness of the finite-list classical image scan, explicit finite coefficient scanning, and the definition of quality-threshold success with four properties |
@@ -38,4 +38,4 @@ For a small, complete module closure, [Qatlib Lean Verification](https://lean-ls
 
 ## Maintenance
 
-This repository is a public snapshot of one research line, exported from the QuantumAtlas open-question research repository; the source commit and every change made during the export are recorded in `NOTICE`. The research itself (question cards, research drafts, later increments) continues in the source repository. Module paths and namespaces were renamed as described in `NOTICE`; compare with the source repository at the recorded commit.
+This repository began as a public snapshot of one research line, exported from the QuantumAtlas open-question research repository; the source commit and every change made during the export are recorded in `NOTICE`. Since the backfill recorded there, the Lean sources and strict consumers of this line are maintained here: changes are proposed as pull requests to this repository and judged by its GitHub Actions, while question cards and research drafts stay in the source repository. Module paths and namespaces were renamed as described in `NOTICE`; use the source commit when comparing the snapshot with the source repository.
